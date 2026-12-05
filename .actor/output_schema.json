@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Crypto Address Validator (Bitcoin, Ethereum, ENS)",
+  "description": "Validate Bitcoin and Ethereum addresses offline in bulk. Detects address type and network, fixes EIP-55 checksums and computes ENS namehashes. No API key needed.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

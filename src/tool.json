@@ -1,0 +1,22 @@
+{
+  "name": "crypto-address-validator-ens",
+  "description": "Validate Bitcoin and Ethereum addresses offline in bulk. Detects address type and network, fixes EIP-55 checksums and computes ENS namehashes. No API key needed.",
+  "pricing": {
+    "event": "batch-checked",
+    "title": "Batch of addresses checked",
+    "usd": 0.005
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "addresses": {
+        "title": "Addresses or ENS names",
+        "type": "array",
+        "description": "Bitcoin addresses, Ethereum addresses (0x...) or ENS names (name.eth), one per entry. Maximum 1000 entries."
+      }
+    },
+    "required": [
+      "addresses"
+    ]
+  }
+}

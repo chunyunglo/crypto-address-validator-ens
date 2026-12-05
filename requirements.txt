@@ -1,0 +1,7 @@
+apify>=2.0,<4
+fastmcp>=2.10,<4
+uvicorn>=0.30
+base58==2.1.1
+eth-utils==4.1.1
+eth-hash==0.7.0
+pycryptodome==3.20.0
