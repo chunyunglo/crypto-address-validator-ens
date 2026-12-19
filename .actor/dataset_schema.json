@@ -1,0 +1,145 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "input": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "input",
+        "example": "0x5aaeb6053f3e94c9b9a09f33669435e7ef1beaed"
+      },
+      "kind": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "kind",
+        "example": "ethereum_address"
+      },
+      "valid": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "valid",
+        "example": true
+      },
+      "network": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "network",
+        "example": "ethereum"
+      },
+      "address_type": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "address_type",
+        "example": "EOA_or_contract"
+      },
+      "normalized": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "normalized",
+        "example": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed"
+      },
+      "payload_hex": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "payload_hex",
+        "example": null
+      },
+      "witness_version": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "witness_version",
+        "example": null
+      },
+      "namehash": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "namehash",
+        "example": null
+      },
+      "error": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "error",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "input",
+          "kind",
+          "valid",
+          "network",
+          "address_type",
+          "normalized",
+          "payload_hex",
+          "witness_version",
+          "namehash",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "input": {
+            "label": "input"
+          },
+          "kind": {
+            "label": "kind"
+          },
+          "valid": {
+            "label": "valid"
+          },
+          "network": {
+            "label": "network"
+          },
+          "address_type": {
+            "label": "address_type"
+          },
+          "normalized": {
+            "label": "normalized"
+          },
+          "payload_hex": {
+            "label": "payload_hex"
+          },
+          "witness_version": {
+            "label": "witness_version"
+          },
+          "namehash": {
+            "label": "namehash"
+          },
+          "error": {
+            "label": "error"
+          }
+        }
+      }
+    }
+  }
+}
