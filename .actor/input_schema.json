@@ -1,0 +1,22 @@
+{
+  "title": "Crypto Address Validator (Bitcoin, Ethereum, ENS)",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "addresses": {
+      "title": "Addresses or ENS names",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Bitcoin addresses, Ethereum addresses (0x...) or ENS names (name.eth), one per entry. Maximum 1000 entries.",
+      "prefill": [
+        "0x5aaeb6053f3e94c9b9a09f33669435e7ef1beaed",
+        "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+        "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4",
+        "foo.eth"
+      ]
+    }
+  },
+  "required": [
+    "addresses"
+  ]
+}
